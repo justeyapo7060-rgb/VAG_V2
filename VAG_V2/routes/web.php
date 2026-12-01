@@ -37,6 +37,7 @@ Route::prefix('parcours')->name('parcours.')->group(function () {
 Route::get('/versements/impayes', [VersementController::class, 'impayes'])->name('versement.impayes');
 Route::get('/inscriptions/{inscription}/versements', [VersementController::class, 'index'])->name('versement.index');
 Route::get('/versements/{versement}/recu', [VersementController::class, 'recu'])->name('versement.recu');
+Route::get('/versements/{versement}/recu/pdf', [VersementController::class, 'recuPdf'])->name('versement.recu.pdf');
 Route::post('/inscriptions/{inscription}/versements', [VersementController::class, 'store'])->name('versement.store');
 
 // Apprenants
